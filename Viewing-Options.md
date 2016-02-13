@@ -40,7 +40,7 @@ Zoom, Shift, Center, and Reset Zoom
 -----------------------------------
 
 One can zoom in/out on the center of the graph display by using the scroll wheel when the mouse 
-pointer is on the display (or by clicking on the ZOOM IN [[images/viewmag%2b.png]] or ZOOM OUT 
+pointer is on the display (or by clicking on the ZOOM IN [[images/viewmag+.png]] or ZOOM OUT 
 [[images/viewmag-.png]] icons).  One can also go to VIEW -&gt; ZOOM IN (ZOOM OUT).
 The graph display may be SHIFTED by left-clicking and dragging the image.
 
