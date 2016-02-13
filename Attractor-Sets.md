@@ -12,7 +12,7 @@ follow the below algorithm A1 or 2 for each selected function individually.  Th
 FUNCTIONS are selected, then the INDIVIDUAL button will create three OUTPUT SETS, one for each
 selected INPUT FUNCTION.
 
-## 1. [SET TYPE = ATTRACTOR and PROCESS TYPE = RANDOM]()
+## 1. SET TYPE = ATTRACTOR and PROCESS TYPE = RANDOM
 
 ### A1. Single Function Iteration Algorithm (when only one INPUT FUNCTION is selected)
 
@@ -56,7 +56,7 @@ called the **(Approximate) Attractor set of the IFS &lt;G<sub>1</sub>,...,G<sub>
 SET**.
  
 
-## 2. [SET TYPE = ATTRACTOR and PROCESS TYPE = FULL]()
+## 2. SET TYPE = ATTRACTOR and PROCESS TYPE = FULL
 
 **This is the same algorithm whether one INPUT FUNCTION or multiple INPUT FUNCTIONS are selected:**
 
