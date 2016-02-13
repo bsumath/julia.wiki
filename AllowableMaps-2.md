@@ -38,7 +38,7 @@ to a REAL vector by first applying a 2x2 REAL matrix, and then adding the vector
 
 \[ax+by+e, cx+dy+f\], i.e.,
 
-<span style="font-size: 12.0pt; font-family: Times New Roman"><img src="AllowableMaps_files/image002-2.gif" width="155" height="27" /></span>
+[[images/image002-2.gif]]
 
 Note: when a pre-image under this map is required, the determinant condition ad-bc
 

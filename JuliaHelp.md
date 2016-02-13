@@ -1,7 +1,7 @@
 |                                                             |                           |                                                             |
 |-------------------------------------------------------------|---------------------------|-------------------------------------------------------------|
-| <img src="SierpTriangleCrop.jpg" width="111" height="94" /> | **HELP FOR JULIA 2.0      
-                                                               FRACTAL DRAWING PROGRAM**  | <img src="FractalCrossCrop.jpg" width="104" height="102" /> |
+| [[images/SierpTriangleCrop.jpg]] | **HELP FOR JULIA 2.0      
+                                                               FRACTAL DRAWING PROGRAM**  | [[images/FractalCrossCrop.jpg]] |
 
 This webpage will give you a basic overview of the what the program [[JULIA|Julia-2]] will do, with links to more detailed information. 
 The program [[JULIA|Julia-2]] is designed to draw ([[for allowable map types|AllowableMaps]]) the following types of sets in the complex plane:
@@ -68,17 +68,17 @@ Note:  If multiple INPUT FUNCTIONS are selected, the FORWARD IMAGE button will 
 
 **[HOW TO SAVE AND PRINT AN IMAGE]()**
 
-Images may be saved as either .jpg or .gif files.  You can do this by clicking on the SAVE IMAGE icon <img src="saveImage.png" width="22" height="22" /> at the top of the window (or by going to FILE -&gt; SAVE IMAGE).  When typing in the file name that you wish to save the image under, you must include the file extension (e.g., imagename.jpg or imagename.gif). 
-Images may be printed by clicking on the PRINT IMAGE icon <img src="print.png" width="22" height="22" /> at the top of the window (or by going to FILE -&gt; PRINT IMAGE).
+Images may be saved as either .jpg or .gif files.  You can do this by clicking on the SAVE IMAGE icon [[images/saveImage.png]] at the top of the window (or by going to FILE -&gt; SAVE IMAGE).  When typing in the file name that you wish to save the image under, you must include the file extension (e.g., imagename.jpg or imagename.gif). 
+Images may be printed by clicking on the PRINT IMAGE icon [[images/print.png]] at the top of the window (or by going to FILE -&gt; PRINT IMAGE).
 
 **[HOW TO SAVE A SESSION]()**
 
-A SESSION may be saved by clicking on the SAVE SESSION icon <img src="sessionsave.png" width="22" height="22" /> at the top of the window (or by going to FILE -&gt; SAVE SESSION).  This will save your session in a .julia.zip file which itself contains multiple files.  One such file will be called session.txt and it will save the SEED,  MIN POINTS TO PLOT,  SKIPS values and the current state of the SET TYPE (JULIA OR ATTRACTOR)  and PROCESS TYPE (RANDOM OR FULL).  Each INPUT FUNCTION will have be saved in a text file of the form in.\*\*\*\*\*\*\*\*.txt  where \*\*\*\*\* is a number which is assigned by Julia to uniquely identify this function (it is connected to the time the file was created).  Each OUTPUT SET is saved in two files of the form  out.\*\*\*\*\*\*\*\*.txt and out.\*\*\*\*\*\*\*\*.dat, where again \*\*\*\*\* is a number which is assigned by Julia to uniquely identify this set.  The .dat file contains the ordered pairs (in a format compatible with Mathematica) and the .txt file contains the HISTORY information (which shows how the selected OUTPUT SET was created, including information on the creation of any auxiliary OUTPUT SETS which were needed). 
+A SESSION may be saved by clicking on the SAVE SESSION icon [[images/sessionsave.png]] at the top of the window (or by going to FILE -&gt; SAVE SESSION).  This will save your session in a .julia.zip file which itself contains multiple files.  One such file will be called session.txt and it will save the SEED,  MIN POINTS TO PLOT,  SKIPS values and the current state of the SET TYPE (JULIA OR ATTRACTOR)  and PROCESS TYPE (RANDOM OR FULL).  Each INPUT FUNCTION will have be saved in a text file of the form in.\*\*\*\*\*\*\*\*.txt  where \*\*\*\*\* is a number which is assigned by Julia to uniquely identify this function (it is connected to the time the file was created).  Each OUTPUT SET is saved in two files of the form  out.\*\*\*\*\*\*\*\*.txt and out.\*\*\*\*\*\*\*\*.dat, where again \*\*\*\*\* is a number which is assigned by Julia to uniquely identify this set.  The .dat file contains the ordered pairs (in a format compatible with Mathematica) and the .txt file contains the HISTORY information (which shows how the selected OUTPUT SET was created, including information on the creation of any auxiliary OUTPUT SETS which were needed). 
 Note that the session files created by Julia can be modified outside of Julia (without using Julia) in order to do such things as add INPUT FUNCTIONS from one SESSION into another SESSION, add OUTPUT SETS from one SESSION into another SESSION, and add OUTPUT SETS created by other applications (such as Mathematica) to a SESSION.  To learn how to modify a SESSION go [[here|ModifySessionFiles]].  The new SESSION can then be loaded into Julia (see below).
 
 **[HOW TO LOAD A PREVIOUSLY SAVED SESSION]()**
 
-A previously saved SESSION may be loaded by clicking on the LOAD A NEW SESSION icon <img src="loadSession.png" width="22" height="22" /> at the top of the window (or by going to FILE -&gt; LOAD SESSION).  You will then be asked to select a session file from your system.  The current version Julia 2.0 will load the new .julia.zip files as well as the old Julia 1.0 files (.julia), but, if you load and then resave such a SESSION a new .julia.zip file will be created in the new format. 
+A previously saved SESSION may be loaded by clicking on the LOAD A NEW SESSION icon [[images/loadSession.png]] at the top of the window (or by going to FILE -&gt; LOAD SESSION).  You will then be asked to select a session file from your system.  The current version Julia 2.0 will load the new .julia.zip files as well as the old Julia 1.0 files (.julia), but, if you load and then resave such a SESSION a new .julia.zip file will be created in the new format. 
 
 [**HOW TO GET E**]()**[XAMPLE SESSION FILES]()**
 

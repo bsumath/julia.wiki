@@ -1,7 +1,7 @@
 |                                                             |                             |                                                             |
 |-------------------------------------------------------------|-----------------------------|-------------------------------------------------------------|
-| <img src="SierpTriangleCrop.jpg" width="111" height="94" /> | **LAUNCH PAGE FOR JULIA 2.1 
-                                                               FRACTAL DRAWING PROGRAM**    | <img src="FractalCrossCrop.jpg" width="104" height="102" /> |
+| [[images/SierpTriangleCrop.jpg]] | **LAUNCH PAGE FOR JULIA 2.1 
+                                                               FRACTAL DRAWING PROGRAM**    | [[images/FractalCrossCrop.jpg]] |
 
 Welcome to the launch page for the Julia fractal drawing program first developed by Team Motivity and Rich Stankewitz of Ball State University, and then further developed by Wendy Conatser, Sida Qiu, and Ben Dean. This program is a specialized tool for the study of various dynamical systems.
 
@@ -33,7 +33,7 @@ You will be asked whether you trust the publisher of the software before it is r
 
 After the program has been installed and run once, it can be accessed either on or off-line through the Java Application Cache Viewer. Accessing the cache viewer on Windows XP is a bit tricky. Go to Start, ControlPanel, Java. On the General tab, under Temporary Internet Files, click on "View..." to access the cache viewer.
 
-<img src="JavaControlPanel.png" width="440" height="497" />
+[[images/JavaControlPanel.png]]
 
 Note:
 -----
@@ -42,11 +42,11 @@ The Java Temporary Internet Files are separate from your system's regular Tempor
 
 The cache viewer looks like this:
 
-<img src="CacheViewer.png" width="720" height="360" />
+[[images/CacheViewer.png]]
 
 Select a program in the cache viewer and the control buttons become active.
 
-<img src="CacheViewerControls.png" width="272" height="95" />
+[[images/CacheViewerControls.png]]
 
 From these buttons you can run the program either on or off-line, create a shortcut to the program, or uninstall the program. (To run the program off-line, press and hold the run button and two options will appear: run online or off-line. Select run off-line to run the program when there is no internet connection.)
 
@@ -58,7 +58,7 @@ Whenever the program is run while your system is connected to the internet, Java
 Installation Link and Code
 ==========================
 
-[Launch Julia 2.1](http://julia.googlecode.com/files/julia-2.1_(stable).jnlp) - Due to a change in Java we have had to adapt Julia 2.0 to Julia 2.1.  Using Java 6, the file from the link installs and then runs fine.  However, with Java 7 some people are finding that they need to adjust the security level to "medium" within Java. After running Julia 2.1, you can then return this setting back to a higher level if you wish.  <span class="style1">Also, a bug has recently developed when saving images, but there is a workaround until this gets fixed in the code.  When you click on the "save image" button a dialogue box opens up asking you for a name and location.  Before you enter that in, you must move that dialog box away from the window showing the picture.   Then when you save the picture it will look like you want.  Otherwise you will get a picture of the dialog box on top of the picture you wanted. </span>
+[Launch Julia 2.1](http://julia.googlecode.com/files/julia-2.1_(stable).jnlp) - Due to a change in Java we have had to adapt Julia 2.0 to Julia 2.1.  Using Java 6, the file from the link installs and then runs fine.  However, with Java 7 some people are finding that they need to adjust the security level to "medium" within Java. After running Julia 2.1, you can then return this setting back to a higher level if you wish.  Also, a bug has recently developed when saving images, but there is a workaround until this gets fixed in the code.  When you click on the "save image" button a dialogue box opens up asking you for a name and location.  Before you enter that in, you must move that dialog box away from the window showing the picture.   Then when you save the picture it will look like you want.  Otherwise you will get a picture of the dialog box on top of the picture you wanted. 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Code available at <http://code.google.com/p/julia/>.  You can also Download and Install the old Julia 1.0 version by clicking [here](http://julia.googlecode.com/files/julia1.0_(stable).jnlp). 
@@ -66,11 +66,11 @@ Code available at <http://code.google.com/p/julia/>.  You can also Download and
 General Program Features
 ========================
 
-The Julia interface looks like this: <img src="Julia.jpg" width="896" height="646" />
+The Julia interface looks like this: [[images/Julia.jpg]]
 
 The left hand panel contains input functions of one of 5 types: complex linear, complex cubic, complex Mobius, complex quadratic, or real affline linear. Add a new function to the input functions list using the Add a function button.
 
-<img src="AddFunction.png" width="347" height="138" />
+[[images/AddFunction.png]]
 
 To produce output sets for viewing in the center graph, select one or more input functions (Control+click selects multiple functions) and hit the one of the buttons in the "Create Set" section. You may create Julia and Attractor sets using either the Random method or the Full method.
 

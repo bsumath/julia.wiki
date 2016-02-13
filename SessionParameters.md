@@ -12,7 +12,7 @@ Random Seeds
 
 After employing option 2 or 3 above you will see a window like the one below open.  By Checking the box next to "Select a Random Seed with both x and y coordinates between -10 and 10" you can have Julia randomly select a seed for you when you click "OK". 
 
-<img src="RandomSeed.jpg" width="256" height="245" />
+[[images/RandomSeed.jpg]]
 
 Polar Coordinate Seeds
 

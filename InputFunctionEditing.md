@@ -4,7 +4,7 @@
 
 **HOW TO ENTER AND INPUT FUNCTION MANUALLY**
 
-INPUT FUNCTIONS can be added manually by clicking on the ADD FUNCTION icon <img src="addformula.png" width="22" height="22" /> (or by or by going to FILE -&gt; ADD FUNCTION).  From here you can select a FUNCTION TYPE ([[for allowable map types|AllowableMaps]]), click NEXT, and then enter the m-value (iterate value - see example below) and the coefficients.  NOTE:  All complex coefficients will be entered as ordered pairs. Thus 3+5i is written {3,5}.  After clicking FINISH the newly entered function will appear in the list in the left window.
+INPUT FUNCTIONS can be added manually by clicking on the ADD FUNCTION icon [[images/addformula.png]] (or by or by going to FILE -&gt; ADD FUNCTION).  From here you can select a FUNCTION TYPE ([[for allowable map types|AllowableMaps]]), click NEXT, and then enter the m-value (iterate value - see example below) and the coefficients.  NOTE:  All complex coefficients will be entered as ordered pairs. Thus 3+5i is written {3,5}.  After clicking FINISH the newly entered function will appear in the list in the left window.
 **The m-value determines the ITERATE to be used**
 
 When an INPUT FUNCTION is entered, the user must also input the m-value, a positive integer used to denote which iterate of the given map is to be used.  **Whenever this map is called by the program, it will always take into account this iterate m-value. ** A value m=1 should be used if you do not wish a higher iterate to be used. 
