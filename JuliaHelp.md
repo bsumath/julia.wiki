@@ -1,10 +1,7 @@
-|                                                             |                           |                                                             |
-|-------------------------------------------------------------|---------------------------|-------------------------------------------------------------|
-| [[images/SierpTriangleCrop.jpg]] | **HELP FOR JULIA 2.0      
-                                                               FRACTAL DRAWING PROGRAM**  | [[images/FractalCrossCrop.jpg]] |
+# [[images/SierpTriangleCrop.jpg|height=80px]] Julia Fractal Drawing Program [[images/FractalCrossCrop.jpg|height=80px]]
 
-This webpage will give you a basic overview of the what the program [[JULIA|Julia-2]] will do, with links to more detailed information. 
-The program [[JULIA|Julia-2]] is designed to draw ([[for allowable map types|AllowableMaps]]) the following types of sets in the complex plane:
+This webpage will give you a basic overview of the what the program [[JULIA|Home]] will do, with links to more detailed information. 
+The program [[JULIA|Home]] is designed to draw ([[for allowable map types|AllowableMaps]]) the following types of sets in the complex plane:
 
 1.  [[Julia sets of a function|JuliaSetDescription]].
      

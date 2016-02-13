@@ -1,7 +1,4 @@
-|                                                             |                             |                                                             |
-|-------------------------------------------------------------|-----------------------------|-------------------------------------------------------------|
-| [[images/SierpTriangleCrop.jpg]] | **LAUNCH PAGE FOR JULIA 2.1 
-                                                               FRACTAL DRAWING PROGRAM**    | [[images/FractalCrossCrop.jpg]] |
+# [[images/SierpTriangleCrop.jpg|height=80px]] Julia Fractal Drawing Program [[images/FractalCrossCrop.jpg|height=80px]]
 
 Welcome to the launch page for the Julia fractal drawing program first developed by Team Motivity and Rich Stankewitz of Ball State University, and then further developed by Wendy Conatser, Sida Qiu, and Ben Dean. This program is a specialized tool for the study of various dynamical systems.
 
