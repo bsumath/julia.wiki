@@ -14,10 +14,10 @@ types of sets in the complex plane:
 3. [[Attractor sets]] of an Iterated Function System (IFS).
 4. [Iterates of a seed value](https://github.com/bsumath/julia/wiki/Attractor-Sets#iterates-of-a-seed-value)
    under any of the [[allowable map types|Allowable Maps]].
-5. [[Postcritical sets]] (of finite order) of any function or semigroup of the
+5. [[Post critical sets]] (of finite order) of any function or semigroup of the
    [[allowable map types|Allowable Maps]].
 6. [Forward](https://github.com/bsumath/julia/wiki/Help#forward-image-button) and
-   [Inverse](https://github.com/bsumath/julia/wiki/Help#inverse-image-randomfull-button]] images
+   [Inverse](https://github.com/bsumath/julia/wiki/Help#inverse-image-randomfull-button) images
    (using any of the [[allowable map types|Allowable Maps]]) of the above sets or any
    [[sets imported into Julia|Modify Session Files]].
 
