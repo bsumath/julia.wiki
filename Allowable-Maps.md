@@ -1,4 +1,4 @@
-**ALLOWABLE MAPS FOR JULIA**
+# Allowable Maps
 
 The allowable map types (INPUT FUNCTIONS) for the JULIA program are the functions **and their iterates** of any map given below.  Note that each is a mapping from the complex plane into the complex plane.
 
