@@ -31,7 +31,7 @@ View Output Set Data
 By right clicking on the OUTPUT SET button of a given OUTPUT SET, you can select VIEW OUTPUT SET 
 DATA to see a .dat file containing the ordered pairs of that OUTPUT SET created.  You can save this 
 .dat file through a text editor and it can be added to the SESSION FILE as a BASIC set by following 
-the instructions [[here|ModifySessionFiles]].  Note that if you want to save this OUTPUT SET data in 
+the instructions [[here|Modify Session Files]]. Note that if you want to save this OUTPUT SET data in
 a way that it can be added to another SESSION FILE and be recognized as an OUTPUT SET created by 
 JULIA (thus not as a BASIC set), you should save the whole SESSION and following the instructions  
 to [[Modify Session Files]].

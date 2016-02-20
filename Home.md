@@ -58,7 +58,7 @@ Version 2.0
 
 Items to be added in the future:
 
-- Expand the list of allowable map types (see [[AllowableMaps.htm|Allowable Maps]]).
+- Expand the list of allowable map types (see [[Allowable Maps]]).
 - Allow parameters to be used when defining functions so that when the parameter value changes, so
   do all the corresponding maps.
 - Create Input Functions which are compositions of different allowable maps.
