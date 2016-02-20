@@ -47,9 +47,3 @@ versions are available and what their features and changes are send a request to
 ## Installation
 
 [Launch Julia](https://bsumath.github.io/julia/jnlp/julia.jnlp)
-
-Also, a bug has recently developed when saving images, but there is a workaround until this gets
-fixed in the code. When you click on the "save image" button a dialogue box opens up asking you for
-a name and location. Before you enter that in, you must move that dialog box away from the window
-showing the picture. Then when you save the picture it will look like you want. Otherwise you will
-get a picture of the dialog box on top of the picture you wanted.
