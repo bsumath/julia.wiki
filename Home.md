@@ -43,6 +43,9 @@ Help
 ----
 [[Help]] is available and describes in detail the features and how to use them.
 
+### Installation
+Refer to [[Installation]] for instructions on running Julia in offline mode.
+
 ### Note
 
 Additions and improvements are constantly being added and so changes will continue to occur.  If you
